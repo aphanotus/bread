@@ -12,7 +12,7 @@ Modified from a recipe by  [King Arthur](https://www.kingarthurbaking.com/recipe
 - 1/4 teaspoon table salt
 - 1/2 teaspoon ground cinnamon
 - 1 cup rolled oats
-- 3/4 cup bran flakes
+- 3/4 cup puffed rice or bran flakes
 - 2/3 cup pecan halves, coarsely chopped
 - 1/2 cup almonds, coarsely chopped
 - 1/2 cup (70g to 80g) dried fruit (for example: 3 Tbsp dried cranberries, 3 Tbsp raisins, 2 Tbsp finely chopped dates)
