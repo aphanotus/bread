@@ -1,4 +1,4 @@
-## Ciabatta
+## High-hydration artisan boule
 
 ![](images/ciabatta84.jpg)
 
@@ -22,7 +22,7 @@ This recipe uses the stretch-and-fold  and tension-pull techniques and bakes in 
 ### Preparation
 
 - **Make the Poolish**. Combine the flour, yeast and water and stir. Cover and let stand at room temperature for 2-3 hours.
-- **Make the Dough**. Add the water to the poolish. Add the salt and stir birefly. Add the flour and stir into a sticky ball.
+- **Make the Dough**. Add the water to the poolish. Add the salt and stir briefly. Add the flour and stir into a sticky ball.
 - Cover and let stand for 20-30 minutes.
 - Ideally, transfer the dough to a transparent, straight-sided container.  
 
@@ -33,7 +33,7 @@ This recipe uses the stretch-and-fold  and tension-pull techniques and bakes in 
   - [ ] Stretch and fold 3
   - [ ] Stretch and fold 4
   - [ ] Stretch and fold 5
-- Let it rise until doubled in size. 
+- Let it rise until increased by about 30 to 50% in size. 
 - **Envelope fold**: Gently turn out the dough onto a clean, un-floured counter. Gently grab one side, stretch it out slightly, and fold it into the center. Repeat this with all four sides.
 - Flip the dough over so the seams are against the counter and the smooth side is facing up.
 - **Tension Pull:** Place your wet hands at the top and bottom of the dough, slightly tucked under. Gently drag the dough toward you without stretching it. Friction with tighten the surface of the dough. Rotate the dough 90 degrees and repeat. You will have enough tension when the surface looks smooth and taut. Stop immediately when it feels tight.
