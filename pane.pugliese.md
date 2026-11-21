@@ -15,24 +15,25 @@ Ideally, use *semola di grano duro rimacinata* (re-milled durum wheat semolina).
 #### For the Dough
 
 - [ ] 390 g water, lukewarm or room temperature
+- [ ] 450 g semola rimacinata
 - [ ] 3/8 tsp instant yeast
 - [ ] 12 g table salt
-- [ ] 450 g semola rimacinata
+- [ ] 20 g water (bassinage, necessary if the semolina is not *rimacinata*)
 
 ### Preparation
 
 - **Make the Biga**. Combine the flour, yeast and water and stir. Place it in an air-tight container at room temperature for 12-16 hours.
-- **Make the Dough**. Tear the fermented biga into small, grape-sized pieces and drop them into your mixing bowl. Add the water to the big and let it soak for 5-10 minutes.  Use your hands to break up the bigs pieces. Add the salt and stir briefly. Add the flour and stir into a sticky ball.
+- **Autolysis**. Mix only the flour and water for the final dough. Cover it and let it rest for 1 to 2 hours, before adding the biga, yeast and salt.
+- **Make the Dough**. Tear the fermented biga into small, grape-sized pieces and drop them into a mixing bowl. Add the bassinage water to the biga and let it soak for 5-10 minutes.  Use your hands to break up the biga pieces. Add the salt and stir briefly. Add the hydrated flour and stir into a sticky ball.
 - Cover and let stand for 20-30 minutes.
 - Ideally, transfer the dough to a transparent, straight-sided container.  
 
 <img src="images/ciabatta.rising.jpg" style="zoom:25%;" />
 
 - **Stretch and fold:** With wet hands, grab one side of the dough, and gently lift it out of the container. Let gravity stretch it out. Then fold it back on itself. Rotate the dough a quarter turn, and repeat the grabbing and pulling. Do this until you’ve made a full circle. Return the dough to container. Repeat this process 3-4 more times at 30-minute intervals for a total of 4-5 sets of stretches and folds.
-  - [ ] Stretch and fold 2
-  - [ ] Stretch and fold 3
-  - [ ] Stretch and fold 4
-  - [ ] Stretch and fold 5
+  - [ ] 2. Stretch and fold
+  - [ ] 3. Coil fold
+  - [ ] 4. Coil fold (Optional. If it holds its shape and resists spreading out there's enough tension.)
   
 - Let it rise until increased by about 30 to 50% in size. 
 
