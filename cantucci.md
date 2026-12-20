@@ -1,8 +1,10 @@
 # Cantucci
 
-Based on my grandmother's recipe, they combine northern Italian cantucci with some of the elements (orange, honey and anise) from Sicily. Makes about 24 cookies.
+![](images/cantucci1.jpg)
 
+Based on my grandmother's recipe, they combine northern Italian cantucci with some of the elements (orange, honey and anise) from Sicily. Makes about 16 large biscotti.
 
+**Note for next time:** The orange and vanilla levels are perfect, but up the anise flavor by really grinding the anise seeds well.
 
 ### Ingredients
 
@@ -11,7 +13,7 @@ Dry Mix:
 
 - 2 cups (240g) **all-purpose flour**
 - 1 tsp **baking powder**
-- 1 tbsp whole **anise seeds**, lightly crushed in a mortar or with a heavy pan
+- 1 tbsp whole **anise seeds**, freshly ground in a mortar
 - ½ tsp kosher **salt**
 
 Egg Foam:
